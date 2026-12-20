@@ -106,13 +106,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Algorand Agentic Access](https://apis.io/agentic-access/algorand/algorand-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (42)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/algorand/algorand-account/)
 - [Algod REST API.](https://apis.io/schemas/algorand/algorand-algod/)
+- [Application](https://apis.io/schemas/algorand/algorand-application/)
+- [ApplicationLocalState](https://apis.io/schemas/algorand/algorand-application-local-state/)
+- [ApplicationParams](https://apis.io/schemas/algorand/algorand-application-params/)
+- [Asset](https://apis.io/schemas/algorand/algorand-asset/)
+- [AssetHolding](https://apis.io/schemas/algorand/algorand-asset-holding/)
+- [AssetParams](https://apis.io/schemas/algorand/algorand-asset-params/)
+- [Block](https://apis.io/schemas/algorand/algorand-block/)
+- [BoxDescriptor](https://apis.io/schemas/algorand/algorand-box-descriptor/)
+- [CreateWalletRequest](https://apis.io/schemas/algorand/algorand-create-wallet-request/)
+- [algod mutex and blocking profiling state.](https://apis.io/schemas/algorand/algorand-debug-settings-prof/)
+- [DeleteKeyRequest](https://apis.io/schemas/algorand/algorand-delete-key-request/)
+- [DeleteMultisigRequest](https://apis.io/schemas/algorand/algorand-delete-multisig-request/)
+- [DryrunRequest](https://apis.io/schemas/algorand/algorand-dryrun-request/)
+- [ExportKeyRequest](https://apis.io/schemas/algorand/algorand-export-key-request/)
+- [ExportMasterKeyRequest](https://apis.io/schemas/algorand/algorand-export-master-key-request/)
+- [ExportMultisigRequest](https://apis.io/schemas/algorand/algorand-export-multisig-request/)
+- [GenerateKeyRequest](https://apis.io/schemas/algorand/algorand-generate-key-request/)
+- [HealthCheck](https://apis.io/schemas/algorand/algorand-health-check/)
+- [ImportKeyRequest](https://apis.io/schemas/algorand/algorand-import-key-request/)
+- [ImportMultisigRequest](https://apis.io/schemas/algorand/algorand-import-multisig-request/)
 - [Indexer](https://apis.io/schemas/algorand/algorand-indexer/)
+- [InitWalletHandleTokenRequest](https://apis.io/schemas/algorand/algorand-init-wallet-handle-token-request/)
 - [for KMD HTTP API](https://apis.io/schemas/algorand/algorand-kmd/)
+- …and 17 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -158,11 +181,12 @@ Postman and Open Collection request collections.
 - [Algod REST API. common Multisig API](https://apis.io/collections/algorand/postman-algorand-multisig-api/)
 - …and 11 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Algorand — jsonschema rules](https://apis.io/rules/algorand/algorand-jsonschema-spectral-rules/)
+- [Algorand API Rules](https://apis.io/rules/algorand/algorand-rules/)
 
 #### Security (2)
 
@@ -198,24 +222,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://dev.algorand.co/getting-started/portal-guide/)
 - [Support](https://dev.algorand.co/)
 - [Blog](https://algorand.co/blog)
-- [Terms of service](https://algorand.co/terms)
 - [Privacy policy](https://algorand.co/privacy-policy)
 - [GitHub](https://github.com/algorand)
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 41.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 46.5 |
+| Contract quality | 51.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 75.0 |
-| Access clarity | 18.4 |
+| Access clarity | 25.5 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -226,7 +249,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -238,8 +261,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/algorand/](https://apis.io/providers/algorand/).
 
